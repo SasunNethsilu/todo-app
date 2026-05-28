@@ -28,7 +28,7 @@ todo-app/
         
 ```
 
-## 🛠️ Local Setup Instructions
+## Local Setup Instructions
 
 Follow these steps to get the application running on your local machine.
 
